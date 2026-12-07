@@ -1,0 +1,16 @@
+{
+  "parameters": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "scan_energy": -1.17400460180196,
+  "independent_energy": -1.0622549725668209,
+  "stderr": 0.01670913342466804,
+  "acceptance": 0.49275,
+  "reference": -1.17447,
+  "samples_per_grid_point": 2000,
+  "blocks": 20,
+  "quick": true,
+  "seed": 42
+}
